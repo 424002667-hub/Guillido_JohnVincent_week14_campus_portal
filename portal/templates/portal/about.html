@@ -1,0 +1,55 @@
+{% extends 'portal/base.html' %}
+{% block title %}About | BSIT Campus Portal{% endblock %}
+
+{% block content %}
+  <section class="page-header-banner">
+    <span class="hero-eyebrow">Platform Architecture</span>
+    <h1>About the BSIT Campus Portal</h1>
+    <p class="hero-lead">
+      Engineered using Django Template Language (DTL) to provide a fast, modular, and inclusive student web experience.
+    </p>
+  </section>
+
+  <div class="about-two-col">
+    <section class="content-panel">
+      <div class="panel-badge">01 • Portal Purpose</div>
+      <h2>Centralized Academic Access</h2>
+      <p>
+        This portal streamlines communication between the Information Technology department and its students by organizing verified academic updates, laboratory schedules, and study materials into one consistent interface.
+      </p>
+    </section>
+
+    <section class="content-panel">
+      <div class="panel-badge">02 • Intended Users</div>
+      <h2>Built for the BSIT Community</h2>
+      <p>
+        Designed primarily for undergraduate BSIT students (including Section BSIT 3.2), laboratory instructors, faculty advisers, and department coordinators.
+      </p>
+    </section>
+  </div>
+
+  <section class="content-panel a11y-showcase">
+    <div class="panel-badge badge-teal">03 • Accessibility Compliance</div>
+    <h2>Accessibility Features Implemented</h2>
+    <p class="panel-intro">
+      Every template component follows inclusive UI principles so all students can navigate comfortably with a mouse, keyboard, or screen reader:
+    </p>
+
+    <div class="a11y-pillars">
+      <div class="pillar-card">
+        <h3>Keyboard-First Navigation</h3>
+        <p>Includes a hidden <strong>"Skip to main content"</strong> link, semantic <code>&lt;nav aria-label="Main navigation"&gt;</code> landmarks, and high-visibility yellow <code>:focus-visible</code> outlines (<code>#ffdb70</code>).</p>
+      </div>
+
+      <div class="pillar-card">
+        <h3>High-Contrast Typography</h3>
+        <p>Deep navy headers (<code>#0f2942</code>) with crisp white text and dark slate body copy (<code>#1e293b</code>) on pure white cards exceed WCAG 2.1 AA contrast standards.</p>
+      </div>
+
+      <div class="pillar-card">
+        <h3>Descriptive Media Alt Text</h3>
+        <p>The department emblem rendered via Django <code>&#123;% static %&#125;</code> includes meaningful <code>alt</code> text for screen readers and assistive technologies.</p>
+      </div>
+    </div>
+  </section>
+{% endblock %}

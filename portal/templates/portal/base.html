@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}BSIT Campus Portal{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'portal/css/style.css' %}">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-utility-bar">
+    <div class="utility-container">
+      <span>College of Information Technology • Academic Year 2026–2027</span>
+      <span class="status-pill"><span class="status-dot"></span> Portal Systems Online</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="header-container">
+      <a href="{% url 'home' %}" class="brand">
+        <img src="{% static 'portal/images/campus_logo.jpg' %}" 
+             alt="BSIT Campus Portal Emblem" width="52" height="52">
+        <div class="brand-text">
+          <span class="portal-title">BSIT Campus Portal</span>
+          <span class="portal-subtitle">Student Information &amp; Academic Hub</span>
+        </div>
+      </a>
+      {% include 'portal/partials/navbar.html' %}
+    </div>
+  </header>
+
+  <main id="main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <strong>BSIT Campus Portal</strong>
+        <p>Official student academic gateway for Python Programming 2 — Laboratory Activity 14.</p>
+      </div>
+      <div class="footer-credits">
+        <p><strong>Guillido, John Vincent P.</strong> • Section BSIT 3.2</p>
+        <p class="footer-sub">Built with Django Template Language &amp; Accessible UI</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

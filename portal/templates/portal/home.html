@@ -1,0 +1,102 @@
+{% extends 'portal/base.html' %}
+{% block title %}Home | BSIT Campus Portal{% endblock %}
+
+{% block content %}
+  <section class="hero-split">
+    <div class="hero-main">
+      <span class="hero-eyebrow">BSIT 3.2 • Student Gateway</span>
+      <h1>Welcome to the BSIT Campus Portal</h1>
+      <p class="hero-lead">
+        Your unified digital campus for real-time department memos, laboratory room schedules, and curated IT learning modules.
+      </p>
+      <div class="hero-actions">
+        <a href="#portal-features" class="btn btn-primary">Explore Portal Features</a>
+        <a href="{% url 'about' %}" class="btn btn-secondary">System &amp; Accessibility Info</a>
+      </div>
+    </div>
+
+    <aside class="hero-bulletin" aria-label="Department Highlights">
+      <div class="bulletin-header">
+        <span class="bulletin-title">Department Bulletin</span>
+        <span class="bulletin-tag">1st Sem</span>
+      </div>
+      <ul class="bulletin-list">
+        <li>
+          <span class="b-date">NOV 28</span>
+          <div>
+            <strong>Week 14 Lab Submission</strong>
+            <span>Django Templates &amp; Static Assets</span>
+          </div>
+        </li>
+        <li>
+          <span class="b-date">LAB 409</span>
+          <div>
+            <strong>Python Programming 2</strong>
+            <span>BSIT 3.2 Laboratory Session</span>
+          </div>
+        </li>
+        <li>
+          <span class="b-date">OPEN</span>
+          <div>
+            <strong>IT Capstone Advising</strong>
+            <span>Faculty consultation slots updated</span>
+          </div>
+        </li>
+      </ul>
+    </aside>
+  </section>
+
+  <section class="stats-strip" aria-label="Portal Highlights">
+    <div class="stat-item">
+      <span class="stat-value">24/7</span>
+      <span class="stat-label">Resource Access</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-value">100%</span>
+      <span class="stat-label">WCAG AA Contrast</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-value">BSIT 3.2</span>
+      <span class="stat-label">Active Cohort</span>
+    </div>
+  </section>
+
+  <section id="portal-features" class="features-section">
+    <div class="section-header">
+      <span class="section-kicker">Core Modules</span>
+      <h2>Portal Features</h2>
+      <p>Everything you need to stay on top of classes, labs, and department announcements.</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="feature-card">
+        <div class="icon-box icon-teal" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        </div>
+        <h3>Announcements</h3>
+        <p>Real-time department memos, tech seminar invitations, and official academic deadlines delivered straight to students.</p>
+        <span class="card-footer-label">Updated Daily →</span>
+      </article>
+
+      <article class="feature-card">
+        <div class="icon-box icon-blue" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <h3>Class &amp; Lab Schedules</h3>
+        <p>Verified room assignments, computer laboratory hours, and section timetables for BSIT lecture and lab blocks.</p>
+        <span class="card-footer-label">Room &amp; Time Sync →</span>
+      </article>
+
+      <article class="feature-card">
+        <div class="icon-box icon-indigo" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <h3>Learning Resources</h3>
+        <p>Curated course syllabi, Python &amp; Django coding standards, and downloadable laboratory guides for coursework.</p>
+        <span class="card-footer-label">Course Repository →</span>
+      </article>
+    </div>
+  </section>
+{% endblock %}
